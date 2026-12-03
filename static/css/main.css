@@ -504,6 +504,11 @@ footer {
   width: 100%;
 }
 
+/* Floated media never spills into the next section. */
+.newsletter h2, h3 {
+  clear: both;
+}
+
 /*
  * Donation
  */
