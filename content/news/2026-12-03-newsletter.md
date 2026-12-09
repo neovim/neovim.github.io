@@ -296,6 +296,7 @@ is not readily available.
 
 What next? Nvim 0.14 topics:
 
+- libghostty, `:terminal` reflow
 - Unified event/hooks system. Key to a holistic, reflective feeling.
 - Redesign sessions. Important for "multiplayer", [OSC 7577](https://github.com/neovim/neovim/issues/42995).
 - Security posture. `:trust` UX.
