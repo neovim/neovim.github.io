@@ -15,10 +15,6 @@ priorities are tracked in [milestones](https://github.com/neovim/neovim/mileston
 
 ### Future (unknown release)
 
-- [Prepare for 1.0](https://github.com/neovim/neovim/issues/20451)
-- Redesign `--remote`
-- Interactive `:!` (`:[range]terminal`, `:[range]write :term sudo tee %`, …) [#1496](https://github.com/neovim/neovim/issues/1496)
-- Redesign (simplify) remote plugin concept, eliminate `:UpdateRemotePlugins`
 - Unified event interface, `nvim_on()`
 - Multibuffer [#30463](https://github.com/neovim/neovim/issues/30463)
 - Lua remote plugin host
@@ -26,6 +22,18 @@ priorities are tracked in [milestones](https://github.com/neovim/neovim/mileston
 - UI protocol: window layout events, messages
 - UI "block-level elements" so plugins can reason about regions
 - UI "affordance" indicator so users know which elements they can interact with
+
+### [0.14](https://github.com/neovim/neovim/milestone/62)
+
+- [Prepare for 1.0](https://github.com/neovim/neovim/issues/20451)
+- libghostty, `:terminal` reflow
+- Interactive `:!` (`:[range]terminal`, `:[range]write :term sudo tee %`, …) [#1496](https://github.com/neovim/neovim/issues/1496)
+- Redesign (simplify) remote plugin concept, eliminate `:UpdateRemotePlugins`
+- Redesign `--remote`
+
+## Completed
+
+Headline features of previous releases; for details see the release notes.
 
 ### [0.13](https://github.com/neovim/neovim/milestone/48) "Batteries Included"
 
@@ -39,10 +47,6 @@ priorities are tracked in [milestones](https://github.com/neovim/neovim/mileston
 - Reimplement `cmdwin` as a normal buffer+window [#40312](https://github.com/neovim/neovim/issues/40312)
 - [Packspec](https://packspec.org/), `pkg.json`
 - [Remote-ssh](/doc/user/gui/#remote-ssh)
-
-## Completed
-
-Here are the headline features of the previous releases; for details see the release notes.
 
 ### [0.12](https://github.com/neovim/neovim/milestone/43?closed=1) "The year of Nvim OOTB"
 
