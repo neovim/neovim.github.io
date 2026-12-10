@@ -1,6 +1,6 @@
 ---
 title: "Neovim 0.13: Multicursor, Remote-SSH, vim.async"
-date: 2026-12-03
+date: 2026-12-09
 category: newsletter
 url: /news/release-0.13/
 ---

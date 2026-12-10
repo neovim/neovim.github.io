@@ -30,6 +30,7 @@ priorities are tracked in [milestones](https://github.com/neovim/neovim/mileston
 - Interactive `:!` (`:[range]terminal`, `:[range]write :term sudo tee %`, …) [#1496](https://github.com/neovim/neovim/issues/1496)
 - Redesign (simplify) remote plugin concept, eliminate `:UpdateRemotePlugins`
 - Redesign `--remote`
+- `vim.o` (soft-deprecate `vim.opt`)
 
 ## Completed
 
