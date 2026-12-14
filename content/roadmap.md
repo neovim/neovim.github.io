@@ -26,7 +26,8 @@ priorities are tracked in [milestones](https://github.com/neovim/neovim/mileston
 ### [0.14](https://github.com/neovim/neovim/milestone/62)
 
 - [Prepare for 1.0](https://github.com/neovim/neovim/issues/20451)
-- libghostty, `:terminal` reflow
+- ✅ libghostty, `:terminal` reflow [#33155](https://github.com/neovim/neovim/issues/33155)
+- variable font sizes [#32539](https://github.com/neovim/neovim/issues/32539)
 - Interactive `:!` (`:[range]terminal`, `:[range]write :term sudo tee %`, …) [#1496](https://github.com/neovim/neovim/issues/1496)
 - Redesign (simplify) remote plugin concept, eliminate `:UpdateRemotePlugins`
 - Redesign `--remote`
