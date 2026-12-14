@@ -9,7 +9,7 @@ url: /news/release-0.13/
 
 Announcing Nvim 0.13, our most featureful, reliable, nimble, and comfortable release ever.
 
-The monumental [0.12 release](https://www.youtube.com/watch?v=h1sCwi0pNyM)
+The monumental [0.12 release](https://neovim.io/news/release-0.12/)
 introduced `vim.pack`, `:restart`, and `:connect`. But 0.13 has 2x more of
 [everything](https://neovim.io/doc/user/news-0.13/), in half the (calendar)
 time.
@@ -297,6 +297,7 @@ is not readily available.
 What next? Nvim 0.14 topics:
 
 - libghostty, `:terminal` reflow
+- variable font sizes
 - Unified event/hooks system. Key to a holistic, reflective feeling.
 - Redesign sessions. Important for "multiplayer", [OSC 7577](https://github.com/neovim/neovim/issues/42995).
 - Security posture. `:trust` UX.
