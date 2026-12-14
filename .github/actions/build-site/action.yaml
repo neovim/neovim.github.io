@@ -8,19 +8,14 @@ runs:
       uses: actions/checkout@v6
       with:
         repository: neovim/neovim
+        # Same commit as the nightly binary, so docs and gen_help_html.lua match the installed nvim.
+        ref: nightly
         path: 'neovim'
-    # Builds the bundled libghostty-vt. Version must satisfy neovim/build.zig.zon.
-    - name: Install Zig
-      uses: mlugg/setup-zig@v2
-      with:
-        version: 0.17.1
     - name: Install Nvim
       shell: bash
       run: |
-        cd ./neovim
-        # Build without sudo: sudo resets PATH, hiding zig.
-        make
-        sudo make install
+        curl -fsSL https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz \
+          | sudo tar -xz -C /usr/local --strip-components=1
     - name: Install Hugo CLI
       shell: bash
       env:
