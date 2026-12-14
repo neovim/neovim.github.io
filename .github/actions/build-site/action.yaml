@@ -9,10 +9,17 @@ runs:
       with:
         repository: neovim/neovim
         path: 'neovim'
+    # Builds the bundled libghostty-vt. Version must satisfy neovim/build.zig.zon.
+    - name: Install Zig
+      uses: mlugg/setup-zig@v2
+      with:
+        version: 0.17.1
     - name: Install Nvim
       shell: bash
       run: |
         cd ./neovim
+        # Build without sudo: sudo resets PATH, hiding zig.
+        make
         sudo make install
     - name: Install Hugo CLI
       shell: bash
