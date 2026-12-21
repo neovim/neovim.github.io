@@ -23,7 +23,7 @@ priorities are tracked in [milestones](https://github.com/neovim/neovim/mileston
 - UI "block-level elements" so plugins can reason about regions
 - UI "affordance" indicator so users know which elements they can interact with
 
-### [0.14](https://github.com/neovim/neovim/milestone/62)
+### [0.14](https://github.com/neovim/neovim/milestone/62) "Exoplexus"
 
 - [Prepare for 1.0](https://github.com/neovim/neovim/issues/20451)
 - ✅ libghostty, `:terminal` reflow [#33155](https://github.com/neovim/neovim/issues/33155)
